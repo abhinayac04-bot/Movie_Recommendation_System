@@ -1,0 +1,51 @@
+movie_id,title,genres
+1,Avatar,Action Adventure Sci-Fi
+2,Titanic,Romance Drama
+3,The Avengers,Action Adventure Sci-Fi
+4,Iron Man,Action Sci-Fi
+5,Thor,Action Fantasy
+6,Captain America,Action Adventure
+7,Doctor Strange,Fantasy Adventure
+8,Black Panther,Action Adventure
+9,Spider-Man Homecoming,Action Adventure
+10,Guardians of the Galaxy,Adventure Sci-Fi
+11,Interstellar,Sci-Fi Drama
+12,Inception,Sci-Fi Thriller
+13,The Dark Knight,Action Crime
+14,Batman Begins,Action Crime
+15,Joker,Crime Drama
+16,The Matrix,Sci-Fi Action
+17,John Wick,Action Thriller
+18,Fast Five,Action Crime
+19,Furious 7,Action Crime
+20,The Lion King,Animation Family
+21,Frozen,Animation Family
+22,Toy Story,Animation Comedy
+23,Finding Nemo,Animation Adventure
+24,Cars,Animation Comedy
+25,Moana,Adventure Family
+26,Coco,Animation Family
+27,Shrek,Animation Comedy
+28,Kung Fu Panda,Animation Action
+29,Harry Potter and the Sorcerer's Stone,Fantasy Adventure
+30,Harry Potter and the Chamber of Secrets,Fantasy Adventure
+31,Harry Potter and the Prisoner of Azkaban,Fantasy Adventure
+32,The Hobbit,Fantasy Adventure
+33,The Lord of the Rings,Fantasy Adventure
+34,Pirates of the Caribbean,Adventure Fantasy
+35,Jurassic Park,Adventure Sci-Fi
+36,Jurassic World,Adventure Sci-Fi
+37,King Kong,Adventure Action
+38,Godzilla,Action Sci-Fi
+39,Transformers,Action Sci-Fi
+40,Bumblebee,Action Sci-Fi
+41,Avengers Endgame,Action Adventure
+42,Avengers Infinity War,Action Adventure
+43,Captain Marvel,Action Adventure
+44,Black Widow,Action Adventure
+45,Ant-Man,Action Comedy
+46,Deadpool,Action Comedy
+47,Logan,Action Drama
+48,X-Men,Action Sci-Fi
+49,Venom,Action Sci-Fi
+50,Morbius,Action Horror
